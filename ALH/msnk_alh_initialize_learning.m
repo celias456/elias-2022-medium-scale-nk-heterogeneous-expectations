@@ -34,10 +34,10 @@ A = zeros(number_endogenous_variables,number_endogenous_variables+number_exogeno
 B = zeros(number_endogenous_variables,number_exogenous_variables,T);
 
 %Initial values for beliefs (equal to HEE solution)
-% A(:,:,1) = [hee.A_1_bar,hee.A_2_bar];
-% A(:,:,2) = [hee.A_1_bar,hee.A_2_bar];
-% B(:,:,1) = hee.B_bar;
-% B(:,:,2) = hee.B_bar;
+A(:,:,1) = [hee.A_1_bar,hee.A_2_bar];
+A(:,:,2) = [hee.A_1_bar,hee.A_2_bar];
+B(:,:,1) = hee.B_bar;
+B(:,:,2) = hee.B_bar;
 
 %Create storage for moment matrices
 R_A = zeros(number_endogenous_variables+number_exogenous_variables,number_endogenous_variables+number_exogenous_variables,T);

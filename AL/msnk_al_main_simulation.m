@@ -25,7 +25,7 @@ T = 343;
 discard = 100;
 
 %Number of simulations to run
-number_simulations = 1000;
+number_simulations = 10000;
 
 %Number of autocorrelation coefficient lags to calculate
 acor_lags = 10;
@@ -34,7 +34,7 @@ acor_lags = 10;
 ccor_lags = 10;
 
 % Set seed state
-seed = 12;
+seed = 123;
 rng(seed);
 
 %% Create storage for summary statistics

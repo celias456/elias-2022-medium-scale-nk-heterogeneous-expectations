@@ -19,7 +19,7 @@ number_state_variables = number_endogenous_variables + number_exogenous_variable
 parameter_info = load('msnk_alh_parameter_estimates.csv');
 
 %Number of periods to generate the IRFs
-T = 10;
+T = 20;
 
 %% Create storage for the impulse responses and forecast error variance decompositions
 

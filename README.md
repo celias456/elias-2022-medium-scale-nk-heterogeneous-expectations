@@ -268,9 +268,9 @@ Times are from the test machine (a 2020s desktop), with up to six MATLAB session
 |---|---|
 | One estimation run of 100,000 draws | roughly 6 hours (extrapolated from 200 draws, which took 45 seconds) |
 | One chain of five runs | roughly 30 hours; the runs cannot be made at the same time, because each starts where the one before it ended |
-| Posterior means, intervals and log marginal likelihood from a saved chain | about 5.5 minutes (measured) |
+| Posterior means, intervals and log marginal likelihood from a saved chain | 5.5 to 8 minutes (measured) |
 | Simulation, 10,000 replications | roughly 20 to 25 minutes (200 replications took 23 seconds; the six parts described under [Verification](#verification) took 4 to 4.5 minutes each) |
-| Forecast | 2.5 to 3 minutes (measured) |
+| Forecast | 2.5 to 4.5 minutes (measured) |
 | Impulse responses and variance decompositions | a few seconds (measured) |
 
 A saved draws file takes 4 to 17 MB. The workspace after a simulation or a forecast takes about 50 MB if it is saved. Memory use was not measured.

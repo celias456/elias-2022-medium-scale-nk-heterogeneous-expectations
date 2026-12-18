@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+type: software
+title: "Replication package for: Adaptive Learning with Heterogeneous Expectations in an Estimated Medium-Scale New Keynesian Model"
+authors:
+  - family-names: Elias
+    given-names: Christopher J.
+    affiliation: Eastern Michigan University
+repository-code: "https://github.com/celias456/elias-2022-medium-scale-nk-heterogeneous-expectations"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Adaptive Learning with Heterogeneous Expectations in an Estimated Medium-Scale New Keynesian Model"
+  authors:
+    - family-names: Elias
+      given-names: Christopher J.
+  journal: "Journal of Macroeconomics"
+  volume: 71
+  start: 103379
+  year: 2022
+  doi: "10.1016/j.jmacro.2021.103379"

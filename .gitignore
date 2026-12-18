@@ -1,0 +1,19 @@
+# Editor backup and autosave files
+*.m~
+*.asv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Saved Metropolis-Hastings draws (large; archived on Harvard Dataverse)
+*_mh_*run_*.mat
+
+# Saved result workspaces
+*_results_*.mat
+
+# Dynare output
+RE/Dynare/+msnk/
+RE/Dynare/msnk/
+RE/Dynare/*.log
+RE/Dynare/msnk_results.mat

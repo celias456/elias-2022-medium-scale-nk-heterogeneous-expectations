@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper listed under preferred-citation."
 type: software
-title: "Replication package for: Adaptive Learning with Heterogeneous Expectations in an Estimated Medium-Scale New Keynesian Model"
+title: "Code for: Adaptive Learning with Heterogeneous Expectations in an Estimated Medium-Scale New Keynesian Model"
 authors:
   - family-names: Elias
     given-names: Christopher J.

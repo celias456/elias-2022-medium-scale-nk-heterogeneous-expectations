@@ -9,7 +9,7 @@ The paper estimates a medium-scale New Keynesian model with constant gain adapti
 ## Requirements
 
 - MATLAB with the Statistics and Machine Learning Toolbox (`mvnrnd`, `normrnd`, `unifrnd`, `prctile`, `chi2inv`).
-- The author's saved posterior draws, which are archived on Harvard Dataverse and are not in this repository; see [Archived files](#archived-files). They are needed for Tables 3 and 6 and Figure 1, unless the estimation is run again. Tables 4, 7, 8 and 9 and Figures 2 to 16 can be produced from this repository alone.
+- The author's saved posterior draws, which are not in this repository; see [Saved files](#saved-files). They are needed for Tables 3 and 6 and Figure 1, unless the estimation is run again. Tables 4, 7, 8 and 9 and Figures 2 to 16 can be produced from this repository alone.
 - Dynare is needed only for `RE/Dynare/msnk.mod`, which is not part of the replication steps; see [Dynare files](#dynare-files).
 
 The results in the paper were most likely produced with MATLAB R2019b on Windows; the release was not recorded at the time. This package was tested with MATLAB R2025a on Windows 11. See [Verification](#verification) for what was tested.
@@ -101,13 +101,13 @@ The simulation script and the impulse response script read `<prefix>_parameter_e
 | `AL/msnk_al_parameter_draws.csv` | Posterior means, 1947Q2–2007Q4 | AL row of Table 7 |
 | `AL/msnk_al_parameter_estimates_robustness.csv` | Posterior means, full data set, initial beliefs of zero | Appendix D |
 
-The values are given to nine decimal places. The files for Table 4 and Table 7 hold exactly the values that are stored in the author's saved result workspaces (see [Archived files](#archived-files)). In the `AL` full data set files the learning gain is 6.03772e-07, as in the author's saved workspace; in the rounded file it is 0.
+The values are given to nine decimal places. The files for Table 4 and Table 7 hold exactly the values that are stored in the author's saved result workspaces (see [Saved files](#saved-files)). In the `AL` full data set files the learning gain is 6.03772e-07, as in the author's saved workspace; in the rounded file it is 0.
 
 In v1.0.0 the files `<prefix>_parameter_estimates.csv` and `<prefix>_parameter_draws.csv` held the robustness values; see [Versions](#versions).
 
-### Archived files
+### Saved files
 
-The author's saved Metropolis-Hastings draws and saved result workspaces are archived on Harvard Dataverse: DATAVERSE_DOI_PENDING. There are 53 files, about 837 MB in total: 45 draws files (428 MB) and 8 result workspaces (409 MB). The archive has the folders `AL`, `ALH` and `RE`; to use the draws, put each file in the folder of the same name in this repository. `MANIFEST.csv` in the archive lists the size and SHA-256 checksum of every file.
+The author's saved Metropolis-Hastings draws and saved result workspaces are not in this repository, because of their size. They are available from the author on request. There are 53 files, about 837 MB in total: 45 draws files (428 MB) and 8 result workspaces (409 MB). They are kept in the folders `AL`, `ALH` and `RE`; to use the draws, put each file in the folder of the same name in this repository.
 
 **Draws.**
 
@@ -297,7 +297,7 @@ A saved draws file takes 4 to 17 MB. The workspace after a simulation or a forec
 
 ## Verification
 
-Checked on 18 December 2026 with MATLAB R2025a on Windows 11, on a copy of this repository with the author's saved draws. The estimation was not run in full; see **Estimation** below. "The author's records" are the saved draws and saved result workspaces (see [Archived files](#archived-files)), the figure data in `Figures`, and the author's results workbooks, which are not part of this repository.
+Checked on 18 December 2026 with MATLAB R2025a on Windows 11, on a copy of this repository with the author's saved draws. The estimation was not run in full; see **Estimation** below. "The author's records" are the saved draws and saved result workspaces (see [Saved files](#saved-files)), the figure data in `Figures`, and the author's results workbooks, which are not part of this repository.
 
 | Result | Status | How it was checked |
 |---|---|---|

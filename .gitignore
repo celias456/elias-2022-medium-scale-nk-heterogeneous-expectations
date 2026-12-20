@@ -6,7 +6,7 @@
 .DS_Store
 Thumbs.db
 
-# Saved Metropolis-Hastings draws (large; archived on Harvard Dataverse)
+# Saved Metropolis-Hastings draws (large; not in this repository, see the README)
 *_mh_*run_*.mat
 
 # Saved result workspaces
